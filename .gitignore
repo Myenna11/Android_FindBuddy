@@ -1,0 +1,29 @@
+# ---- Android/Gradle ----
+.gradle/
+build/
+**/build/
+local.properties
+/.gradle
+/.cxx
+/.externalNativeBuild
+/captures
+
+# ---- IntelliJ / Android Studio ----
+*.iml
+.idea/
+
+# ---- Logs ----
+*.log
+
+# ---- OS files ----
+.DS_Store
+
+# ---- Keystore ----
+*.jks
+*.keystore
+
+app.zip
+app.zip
+app.zip
+*firebase-adminsdk*.json
+serviceAccount*.json

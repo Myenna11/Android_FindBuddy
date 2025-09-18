@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "586009861484",
+    "project_id": "findbuddy-d4ec4",
+    "storage_bucket": "findbuddy-d4ec4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:586009861484:android:fbabd41491b911eef42749",
+        "android_client_info": {
+          "package_name": "com.mandy.findbuddy"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAU6crofmdT5bYpjwnlCVLaC7luUt_CjA0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

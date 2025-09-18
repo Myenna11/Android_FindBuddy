@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary 蓝紫 -->
+    <color name="md_theme_light_primary">#5261FF</color>
+    <color name="md_theme_light_onPrimary">#FFFFFF</color>
+
+    <color name="md_theme_light_secondary">#8B95FF</color>
+    <color name="md_theme_light_onSecondary">#FFFFFF</color>
+
+    <!-- Card / Chip 表面 -->
+    <color name="surface_container">#EEF1FF</color>
+
+    <!-- 深色等同一套（可用 Material Theme Builder 生成，也可暂留动态色） -->
+</resources>
